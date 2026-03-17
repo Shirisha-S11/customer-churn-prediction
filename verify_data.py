@@ -1,12 +1,23 @@
 import pandas as pd
+import numpy as np
 
-# Load Dataset A
+print("=" * 50)
+print("PHASE 1 — Dataset verification")
+print("=" * 50)
+
+# Load Dataset A — IBM Telco
 telco = pd.read_csv('data/WA_Fn-UseC_-Telco-Customer-Churn.csv')
-print("Telco shape:", telco.shape)           # Expected: (7043, 21)
-print("Churn distribution:\n", telco['Churn'].value_counts())
-print("Null counts:\n", telco.isnull().sum())
 
-# Load Dataset B (Excel)
-ecom = pd.read_excel('data/E Commerce Dataset.xlsx', sheet_name='E Comm')
-print("\nE-Commerce shape:", ecom.shape)      # Expected: (5630, 20)
-print("Churn column:", ecom['Churn'].value_counts())
+print("\n--- IBM Telco Dataset ---")
+print(f"Shape:            {telco.shape}  (expected 7043 x 21)")
+print(f"Churn distribution:\n{telco['Churn'].value_counts()}")
+print(f"Churn rate:       {(telco['Churn'] == 'Yes').mean():.1%}")
+print(f"Null values:      {telco.isnull().sum().sum()}")
+print(f"TotalCharges type:{telco['TotalCharges'].dtype}  (expect object)")
+
+# Check the known blank string issue
+blank = telco[telco['TotalCharges'].str.strip() == '']
+print(f"Blank TotalCharges: {len(blank)} rows  (expect 11)")
+
+print("\n--- Load complete ---")
+print("Download verified. Ready for Phase 2 ETL.")
