@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.pyc
+.ipynb_checkpoints/
+
+# Data — never upload full datasets to GitHub
+data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+data/telco_cleaned.csv
+data/train_test_splits.pkl
+data/*.xlsx
+*.hyper
+
+# VS Code
+.vscode/

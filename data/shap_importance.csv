@@ -1,0 +1,16 @@
+Feature,Importance
+Contract_Two year,0.56086314
+tenure,0.31533396
+Contract_One year,0.29295143
+InternetService_Fiber optic,0.29180783
+MonthlyCharges,0.13319829
+PaymentMethod_Electronic check,0.12795442
+TotalCharges,0.07933527
+InternetService_No,0.059102066
+ChargesPerMonth,0.058189478
+StreamingMovies_Yes,0.05497224
+OnlineSecurity_Yes,0.052008472
+PaperlessBilling,0.05044034
+StreamingTV_Yes,0.03562341
+SeniorCitizen,0.030502258
+MultipleLines_Yes,0.02765389
